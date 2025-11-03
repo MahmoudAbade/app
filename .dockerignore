@@ -1,0 +1,37 @@
+# Exclude local MySQL data and sockets
+mysql-data
+mysql-data/**
+**/mysql-data/**
+*.sock
+
+# MySQL on-disk artifacts
+*.ibd
+*.frm
+*.MYD
+*.MYI
+*.CSM
+*.CSV
+*.TRN
+*.opt
+*.log
+
+# VCS and editor files
+.git
+.git/**
+*.swp
+*.swo
+.DS_Store
+
+# Python caches
+__pycache__/
+**/__pycache__/**
+*.pyc
+*.pyo
+
+# Not needed in the image
+docker-compose.yaml
+Screenshot*.png
+
+# Node/npm (if present)
+node_modules/
+**/node_modules/**
